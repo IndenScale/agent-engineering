@@ -1,0 +1,7 @@
+# 求职相关文件
+RESUME_*.md
+job-analysis-*.md
+
+# 其他不需要版本控制的文件
+.DS_Store
+*.log
